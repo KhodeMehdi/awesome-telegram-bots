@@ -36,6 +36,7 @@ Fork the repo and submit a Pull Request, or open a [new issue](https://github.co
 | :--- | :--- |
 | [@NanoBananaNeurobot](https://t.me/NanoBananaNeurobot) | Nano Banana Image generation  |
 | [@jggl_ai_bot](https://t.me/jggl_ai_bot) | the AI that turns your ideas into full music tracks in just a few minutes. |
+| [@SwitchboardManagerBot](https://t.me/SwitchboardManagerBot) | Bring your agents to Telegram and WhatsApp. Team them up in a group, or add them to friend groups. |
 
 
 ## Security
