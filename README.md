@@ -51,6 +51,7 @@ Fork the repo and submit a Pull Request, or open a [new issue](https://github.co
 | Bot Username | Description |
 | :--- | :--- |
 | [@LabRateBot](https://t.me/LabRateBot) | An assistant for tracking currency and market rates with ease. |
+| [@GiftRateApp](https://t.me/GiftRateApp?start=src_github) | Telegram gift/NFT deal alerts: instant alerts for one exact item with photo, market vs deal price, listing age and its own Buy button; like-for-like, premium/black-NFT first. 24h free trial, then Pro $5/month (5 USDT BEP20); 10% escrow. Disclosure: this is our own bot. |
 
 
 ## 🏃 Health & Fitness
